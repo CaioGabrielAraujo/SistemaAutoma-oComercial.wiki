@@ -9,7 +9,7 @@
 **Artefatos de Desenvolvimento**
 
 * [Documento de Visão](https://github.com/CaioGabrielAraujo/SistemaAutoma-oComercial/wiki/Documento-de-Vis%C3%A3o)
-* [Diagramas](https://github.com/CaioGabrielAraujo/SistemaAutoma-oComercial/wiki/Diagramass)
+* [Diagramas](https://github.com/CaioGabrielAraujo/SistemaAutoma-oComercial/wiki/Diagramas)
 * [Canvas](https://github.com/CaioGabrielAraujo/SistemaAutoma-oComercial/wiki/Canvas)
 
 **Planejamento da Release**
