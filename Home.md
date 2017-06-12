@@ -10,4 +10,3 @@ Este projeto será desenvolvido pelo grupo Code Master da disciplina de Desenvol
 |  João Gabriel | @joaosaliba |
 |  Geovanne Santos | @saraivinha97 |
 |  Michel | @micheldcamargo |
-|  Natanael | @natons |
