@@ -3,7 +3,6 @@
 |-------------------------|------------------------------------------------------------------------------------------------------------------|
 | Product Owner | Joao Gabriel|
 | Scrum Master | Michel | 
-| Desenvolvedor | Caio| 
 | Desenvolvedor | Geovanne | 
 | Desenvolvedor | Caio Gabriel| 
 
