@@ -5,7 +5,7 @@
 | Scrum Master | Michel | 
 | Desenvolvedor | Caio| 
 | Desenvolvedor | Geovanne | 
-| Desenvolvedor | Natanael | 
+| Desenvolvedor | Caio Gabriel| 
 
 
 # Product Backlog
