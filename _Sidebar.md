@@ -23,9 +23,4 @@
 * [Sprint 2](https://github.com/CaioGabrielAraujo/SistemaAutoma-oComercial/wiki/Sprint-2)
 * [Sprint 3](https://github.com/CaioGabrielAraujo/SistemaAutoma-oComercial/wiki/Sprint-3)
 
-**Segunda Release**
-
-* [Sprint 0](https://github.com/CaioGabrielAraujo/SistemaAutoma-oComercial/wiki/Sprint-0)
-* [Sprint 1](https://github.com/CaioGabrielAraujo/SistemaAutoma-oComercial/wiki/Sprint-1)
-* [Sprint 2](https://github.com/CaioGabrielAraujo/SistemaAutoma-oComercial/wiki/Sprint-2)
 
