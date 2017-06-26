@@ -12,10 +12,10 @@
 | UC | Descrição |
 |-------------------------|------------------------------------------------------------------------------------------------------------------|
 | UC07 | Eu, como funcionário, gostaria de poder efetuar uma nova venda	 | 
-| UC10 | Eu, como usuário, desejo poder visualizar todas as vendas já cadastradas | 
+| UC10 | Eu, como Funcionário, desejo poder visualizar todas as vendas já cadastradas | 
 
 
 
 | Pontos planejados | 7 |
 |-------------------------|------------------------------------------------------------------------------------------------------------------|
-| Pontos Entregues | 0 |
+| Pontos Entregues | 7 |
