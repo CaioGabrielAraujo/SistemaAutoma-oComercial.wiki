@@ -120,8 +120,11 @@ Com o propósito destinado à compreensão do problema e à definição do que s
 ## 6.3 Requisitos Não Funcionais
 |  Identificador       | Descrição |
 |    ----------  | -------- |                           
-|  RNF01 |  Para efetuar o cadastro de algum produto o funcionário/ gerente deve estar logado. |
+|  RNF01 |  É preciso um administrador previamente cadastrado para efetuar cadastro de novos usuários/funcionários.|
 |  RNF02 |  É necessário uma conexão de rede com o servidor onde está o Banco de Dados |
+|  RNF03 |  Para efetuar o cadastro de algum produto o funcionário/ gerente deve estar logado. |
+|  RNF04 |  Para visualização de itens é necessário estar logado, ou como funcionário ou como administrador.|
+
 
 
 ## 6.4 Dependências
