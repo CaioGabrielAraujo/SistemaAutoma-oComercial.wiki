@@ -18,5 +18,6 @@
 | UC09 | Eu, como usuário, desejo poder gerar um relatório dos produtos em estoque |
 
 
-| Pontos planejados | 12 |
+| Pontos planejados | 20 |
 |-------------------------|------------------------------------------------------------------------------------------------------------------|
+|Pontos Entregues | 12 |
