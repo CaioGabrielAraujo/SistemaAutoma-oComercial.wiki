@@ -52,7 +52,7 @@ Há uma grande oportunidade de expansão do software e aplicação em empresas q
 |  Solução   | Desenvolvimento de um Software capaz de ter controle de entrada e saída de mercadorias do estoque. |
 
 ## 2.3 Melhorias no Processo
-O processo adotado por algumas empresas é considerado arcaico. pois o controle de estoque quando feito é em tabelas de papel, ou as vezes nenhuma  forma de controle é adotada. Com a utilização da aplicação  poderá ter um maior controle. Assim como  fazer-se previsão de compras de mercadorias quando necessária.
+O processo adotado por algumas empresas é considerado arcaico, pois o controle de estoque quando feito é em tabelas de papel, ou as vezes nenhuma  forma de controle é adotada. Com a utilização da aplicação  poderá ter um maior controle. Assim como  fazer-se previsão de compras de mercadorias quando necessária.
 
 # 3. Descrição dos envolvidos
 ## 3.1  Envolvidos
